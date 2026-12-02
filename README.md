@@ -1,4 +1,4 @@
-## Hi, I'm Samriddhi 👋
+## Hi, I'm Samriddhi 
 
 High school researcher working at the intersection of AI and health.
 
