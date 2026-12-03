@@ -1,6 +1,6 @@
 ## Hi, I'm Samriddhi Gusain
 
-High school researcher using AI, medical imaging, and open data to study health.
+High school researcher, medical imaging, and open data to study health.
 
 ### Research
 
